@@ -7,5 +7,7 @@ LISTA DE REQUERIMIENTOS FUNCIONALES
 
 2. Modulo Personal
 
+3. modulo Tipos de Lavado
+
 
 
