@@ -22,5 +22,6 @@ LISTA DE REQUERIMIENTOS NO FUNCIONALES
 * Seguridad
 * Performancia
 * Mantenibilidad
+* Escalabilidad
 
 
