@@ -1,4 +1,5 @@
-1. Integración: GitHub [https://github.com/ASW-20171/SW-LAutos/](https://github.com/ASW-20171/SW-LAutos/)
+1. Gestión: Trello
+2. Integración: GitHub [https://github.com/ASW-20171/SW-LAutos/]
 2. Modelo: Enterprise Architec
 3. Prototipado: Balsamiq Mockups
 4. Framework base: Django 1.9 
