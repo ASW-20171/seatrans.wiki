@@ -1,7 +1,7 @@
-**Integración:**
-**Modelo:**
-**Prototipado:**
-**Framework base:**
-**Base de Datos:**
-**IDE:**
-**Comunicacion:**
+# Integración:
+# Modelo:
+Prototipado:
+Framework base:**
+Base de Datos:**
+IDE:**
+Comunicacion:**
