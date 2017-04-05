@@ -1,19 +1,17 @@
-LISTA DE REQUERIMIENTOS FUNCIONALES
-1. Modulo Auto:
-* agregar auto
-* editar auto
-* eliminar auto
+**LISTA DE REQUERIMIENTOS FUNCIONALES**
+1. **Modulo Servicio:**
+* mantenimiento atención
 
-2. Modulo Lavado
+2. **Modulo Lavado:**
 * mantenimiento auto
-* mantenimiento categoria
+* mantenimiento categoría
 * mantenimiento estado
 
-3. Modulo Gestión Usuario:
+3. **Modulo Gestión Usuario:**
 * registrar usuario
 * roles de usuario
 
-3. Modulo Reportes
+3. **Modulo Reportes**
 * reporte de usuarios 
 * reporte de autos
 
