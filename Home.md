@@ -13,14 +13,17 @@ Welcome to the SW-LAutos wiki! -------->
 **Modulo Usuario:**
 1. Gestion Usuerio
 2. Gestion Roles
+
 **Modulo Reserva:**
+1. Gestión Lugares 
+2. Gestión Horarios
+3.
+
+**Modulo Cliente:**
 1. 
 2.
 3.
-**Modulo Cliente:**
-1.
-2.
-3.
+
 **Modulo Pago:**
 1.
 2.
