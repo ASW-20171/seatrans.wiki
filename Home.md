@@ -2,11 +2,11 @@
 
 
 
-Welcome to the SW-LAutos wiki! -------->
+**Welcome to the SW-LAutos wiki! -------->**
 
 
 **INFORME DE LA UNIDAD 1: diseño de la arquitectura de alto nivel **
-[INFORME GOOGLE DRIVE](https://docs.google.com/document/d/1E-ta9gNROawphiCC3SbcDMTIF5PYxTgr_e4vWp3raBc/edit)
+[INFORME GOOGLE DRIVE](https://docs.google.com/document/d/1E-ta9gNROawphiCC3SbcDMTIF5PYxTgr_e4vWp3raBc/edit?usp=sharing)
 
 # REQUERIMIENTOS FUNCIONALES / SeaTrans
 
