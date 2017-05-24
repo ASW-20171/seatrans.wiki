@@ -11,10 +11,10 @@ Welcome to the SW-LAutos wiki! -------->
 **REQUERIMIENTOS FUNCIONALES:**
 
 **Modulo Usuario:**
-1. 
-2.
+1. Gestion Usuerio
+2. Gestion Roles
 **Modulo Reserva:**
-1.
+1. 
 2.
 3.
 **Modulo Cliente:**
