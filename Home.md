@@ -8,27 +8,38 @@ Welcome to the SW-LAutos wiki! -------->
 **INFORME DE LA UNIDAD 1: diseño de la arquitectura de alto nivel **
 [INFORME GOOGLE DRIVE](https://docs.google.com/document/d/1q0e22RaymljTCZujLVyYnfvQUxGv2XXPCxsWntqIW3U/edit)
 
-**REQUERIMIENTOS FUNCIONALES:**
+# REQUERIMIENTOS
 
-**Modulo Usuario:**
-1. Gestion Usuerio
-2. Gestion Roles
+## MÓDULO Cuentas y Administración de Usuarios
 
-**Modulo Reserva:**
-1. Gestión Lugares 
-2. Gestión Horarios
-3.
+ * Mantenimiento Usuarios
+ * Mantenimiento Roles y Permisos
 
-**Modulo Cliente:**
-1. 
-2.
-3.
 
-**Modulo Pago:**
-1.
-2.
-3.
-**Modulo Reportes**
-1. 
-2.
-3.
+## MÓDULO Horarios
+
+ * Mantenimiento Salidas
+ * Mantenimiento Llegadas
+ * Mantenimiento Lugares
+
+
+## MÓDULO Reservas
+
+ * Mantenimiento Asientos
+ * Mantenimiento Bus
+ * Mantenimiento Horario
+
+## MÓDULO Clientes
+
+ * Mantenimiento Cliente
+ * Mantenimiento 
+
+## MÓDULO Pagos
+ 
+ * Mantenimiento Pago
+ * Mantenimiento Facturación
+
+## MÓDULO Reportes
+
+ * Reporte de Salidas por día, mes y año
+ * Reporte de Clientes por salida, por mes y año
