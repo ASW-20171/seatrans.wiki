@@ -10,15 +10,22 @@ Welcome to the SW-LAutos wiki! -------->
 
 **REQUERIMIENTOS FUNCIONALES:**
 
-** Modulo Usuario:**
+**Modulo Usuario:**
 1. 
 2.
-** Modulo Reserva:**
+**Modulo Reserva:**
+1.
+2.
 3.
-4.
-** Modulo Cliente:**
-
-** Modulo Pago:**
-
-** Modulo Reportes**
-
+**Modulo Cliente:**
+1.
+2.
+3.
+**Modulo Pago:**
+1.
+2.
+3.
+**Modulo Reportes**
+1. 
+2.
+3.
