@@ -2,7 +2,7 @@
 
 
 
-**Welcome to the SW-LAutos wiki! -------->**
+**Welcome to the seaTrans wiki! -------->**
 
 
 **INFORME DE LA UNIDAD 1: diseño de la arquitectura de alto nivel **
